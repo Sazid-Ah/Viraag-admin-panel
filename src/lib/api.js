@@ -1,5 +1,5 @@
 export const API_BASE_URL = (
-  process.env.NEXT_PUBLIC_API_BASE_URL || 'http://52.66.143.64'
+  process.env.NEXT_PUBLIC_API_BASE_URL || 'https://api.theviraag.com'
 ).replace(/\/$/, '');
 
 export const TOKEN_KEY = 'viraag_admin_token';
